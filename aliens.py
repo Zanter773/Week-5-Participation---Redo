@@ -10,4 +10,4 @@ if alien_color == 'green':
 elif alien_color == 'yellow':
     print("You got 10 points!")
 else:
-    print("You got 10 points!")
+    print("You got 15 points!")
